@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/formanullah-git/formanullah-git/main/assets/banner.svg?v=2" alt="Forman Ullah - AI, Technology, Research" width="100%">
+  <img src="https://raw.githubusercontent.com/formanullah-git/formanullah-git/main/assets/banner.svg?v=3" alt="Forman Ullah - AI, Technology, Research" width="100%">
 </p>
 
 <h3 align="center">AI Enthusiast · Technology Explorer · Builder</h3>
