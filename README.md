@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/formanullah-git/formanullah-git/main/assets/banner.svg" alt="Forman Ullah - AI, Technology, Research, Building" width="100%">
+  <img src="https://raw.githubusercontent.com/formanullah-git/formanullah-git/main/assets/banner.svg" alt="Forman Ullah - AI, Technology, Research" width="100%">
 </p>
-
-<h1 align="center">Hi, I'm Forman Ullah 👋</h1>
 
 <h3 align="center">AI Enthusiast · Technology Explorer · Builder</h3>
 
@@ -11,14 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://formanullah-git.github.io/"><img src="https://img.shields.io/badge/Portfolio-formanullah--git.github.io-0F52BA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/forman-ullah-5a1733378/"><img src="https://img.shields.io/badge/LinkedIn-Forman%20Ullah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://x.com/formansamin"><img src="https://img.shields.io/badge/X-@formansamin-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://youtube.com/@saminlab"><img src="https://img.shields.io/badge/YouTube-@saminlab-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=4F8DFF&center=true&vCenter=true&width=520&lines=Exploring+AI+%26+Machine+Learning;Building+experimental+projects;Learning+by+creating+and+improving" alt="Typing SVG">
+  <a href="https://formanullah-git.github.io/"><img src="https://img.shields.io/badge/Portfolio-formanullah--git.github.io-2b3038?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/forman-ullah-5a1733378/"><img src="https://img.shields.io/badge/LinkedIn-Forman%20Ullah-2b3038?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/formansamin"><img src="https://img.shields.io/badge/X-@formansamin-2b3038?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://youtube.com/@saminlab"><img src="https://img.shields.io/badge/YouTube-@saminlab-2b3038?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
 ---
@@ -45,22 +39,22 @@ I'm interested in understanding how technology works and using it to build meani
 <table>
   <tr>
     <td width="25%" valign="top">
-      <h4>🌐 Portfolio</h4>
+      <h4>Portfolio</h4>
       <p>My personal developer portfolio.</p>
       <a href="https://formanullah-git.github.io/">Visit site</a>
     </td>
     <td width="25%" valign="top">
-      <h4>🔬 QUAISEK</h4>
+      <h4>QUAISEK</h4>
       <p>AI research &amp; technology.</p>
       <a href="https://quaiseek.com">quaiseek.com</a>
     </td>
     <td width="25%" valign="top">
-      <h4>🎬 SAMIN LAB</h4>
+      <h4>SAMIN LAB</h4>
       <p>Experimental 2D motion studio.</p>
       <a href="https://youtube.com/@saminlab">YouTube channel</a>
     </td>
     <td width="25%" valign="top">
-      <h4>🧪 SaminLabs</h4>
+      <h4>SaminLabs</h4>
       <p>Technology and AI projects.</p>
       <sub>Coming soon</sub>
     </td>
@@ -78,7 +72,7 @@ I'm interested in understanding how technology works and using it to build meani
 ### GitHub Activity
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=formanullah-git&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=0F52BA&icon_color=0F52BA" alt="GitHub stats">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=formanullah-git&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=b8a98a&icon_color=9aa1ad&text_color=c9ced6" alt="GitHub stats">
 </p>
 
 ### Contribution Graph
