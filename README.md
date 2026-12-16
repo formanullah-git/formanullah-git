@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0F52BA&height=180&section=header&text=Samin&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI%20%C2%B7%20Technology%20%C2%B7%20Research%20%C2%B7%20Building&descSize=18&descAlignY=60" alt="Banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0F52BA&height=180&section=header&text=Forman Ullah&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI%20%C2%B7%20Technology%20%C2%B7%20Research%20%C2%B7%20Building&descSize=18&descAlignY=60" alt="Banner">
 </p>
 
 <h1 align="center">Hi, I'm Samin 👋</h1>
