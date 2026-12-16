@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0F52BA&height=180&section=header&text=Forman%20Ullah&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=AI%20%C2%B7%20Technology%20%C2%B7%20Research%20%C2%B7%20Building&descSize=18&descAlignY=60" alt="Banner">
+  <img src="https://raw.githubusercontent.com/formanullah-git/formanullah-git/main/assets/banner.svg" alt="Forman Ullah - AI, Technology, Research, Building" width="100%">
 </p>
 
 <h1 align="center">Hi, I'm Forman Ullah 👋</h1>
@@ -11,13 +11,14 @@
 </p>
 
 <p align="center">
-  <a href="https://formanullah-git.github.io/"><img src="https://img.shields.io/badge/Portfolio-formanullah--git.github.io-0F52BA?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://quaiseek.com"><img src="https://img.shields.io/badge/QUAISEK-quaiseek.com-0d1117?style=flat-square" alt="QUAISEK"></a>
-  <img src="https://img.shields.io/badge/Location-Bangladesh-0d1117?style=flat-square" alt="Location">
+  <a href="https://formanullah-git.github.io/"><img src="https://img.shields.io/badge/Portfolio-formanullah--git.github.io-0F52BA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/forman-ullah-5a1733378/"><img src="https://img.shields.io/badge/LinkedIn-Forman%20Ullah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/formansamin"><img src="https://img.shields.io/badge/X-@formansamin-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://youtube.com/@saminlab"><img src="https://img.shields.io/badge/YouTube-@saminlab-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=0F52BA&center=true&vCenter=true&width=520&lines=Exploring+AI+%26+Machine+Learning;Building+experimental+projects;Learning+by+creating+and+improving" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=4F8DFF&center=true&vCenter=true&width=520&lines=Exploring+AI+%26+Machine+Learning;Building+experimental+projects;Learning+by+creating+and+improving" alt="Typing SVG">
 </p>
 
 ---
@@ -56,7 +57,7 @@ I'm interested in understanding how technology works and using it to build meani
     <td width="25%" valign="top">
       <h4>🎬 SAMIN LAB</h4>
       <p>Experimental 2D motion studio.</p>
-      <sub>Coming soon</sub>
+      <a href="https://youtube.com/@saminlab">YouTube channel</a>
     </td>
     <td width="25%" valign="top">
       <h4>🧪 SaminLabs</h4>
@@ -94,6 +95,9 @@ Learning, experimenting, and building practical projects with AI and modern tech
 ### Connect
 
 - Portfolio: [formanullah-git.github.io](https://formanullah-git.github.io/)
+- LinkedIn: [Forman Ullah](https://www.linkedin.com/in/forman-ullah-5a1733378/)
+- X: [@formansamin](https://x.com/formansamin)
+- YouTube: [@saminlab](https://youtube.com/@saminlab)
 - QUAISEK: [quaiseek.com](https://quaiseek.com)
 
 ---
