@@ -63,6 +63,8 @@ I'm interested in understanding how technology works and using it to build meani
 
 > Repository links will be added as each project goes public.
 
+**Nebulix** - a real-time 3D cosmos explorer, from your night sky to the observable universe. [Live demo](https://formanullah-git.github.io/nebulix/) · [Source code](https://github.com/formanullah-git/nebulix)
+
 ### Technologies
 
 <p>
