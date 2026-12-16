@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0F52BA&height=180&section=header&text=Forman Ullah&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI%20%C2%B7%20Technology%20%C2%B7%20Research%20%C2%B7%20Building&descSize=18&descAlignY=60" alt="Banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0F52BA&height=180&section=header&text=Forman%20Ullah&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=AI%20%C2%B7%20Technology%20%C2%B7%20Research%20%C2%B7%20Building&descSize=18&descAlignY=60" alt="Banner">
 </p>
 
-<h1 align="center">Hi, I'm Samin 👋</h1>
+<h1 align="center">Hi, I'm Forman Ullah 👋</h1>
 
 <h3 align="center">AI Enthusiast · Technology Explorer · Builder</h3>
 
@@ -11,7 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://quaiseek.com"><img src="https://img.shields.io/badge/Website-quaiseek.com-0F52BA?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://formanullah-git.github.io/"><img src="https://img.shields.io/badge/Portfolio-formanullah--git.github.io-0F52BA?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://quaiseek.com"><img src="https://img.shields.io/badge/QUAISEK-quaiseek.com-0d1117?style=flat-square" alt="QUAISEK"></a>
   <img src="https://img.shields.io/badge/Location-Bangladesh-0d1117?style=flat-square" alt="Location">
 </p>
 
@@ -42,17 +43,22 @@ I'm interested in understanding how technology works and using it to build meani
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
+      <h4>🌐 Portfolio</h4>
+      <p>My personal developer portfolio.</p>
+      <a href="https://formanullah-git.github.io/">Visit site</a>
+    </td>
+    <td width="25%" valign="top">
       <h4>🔬 QUAISEK</h4>
       <p>AI research &amp; technology.</p>
       <a href="https://quaiseek.com">quaiseek.com</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
       <h4>🎬 SAMIN LAB</h4>
       <p>Experimental 2D motion studio.</p>
       <sub>Coming soon</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
       <h4>🧪 SaminLabs</h4>
       <p>Technology and AI projects.</p>
       <sub>Coming soon</sub>
@@ -87,7 +93,8 @@ Learning, experimenting, and building practical projects with AI and modern tech
 
 ### Connect
 
-- Portfolio: [quaiseek.com](https://quaiseek.com)
+- Portfolio: [formanullah-git.github.io](https://formanullah-git.github.io/)
+- QUAISEK: [quaiseek.com](https://quaiseek.com)
 
 ---
 
